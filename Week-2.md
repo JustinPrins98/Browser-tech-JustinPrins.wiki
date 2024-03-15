@@ -1,11 +1,19 @@
+# Week 2
+
+##
+Deze week kregen wij uitleg over de verschillende validatie meldingen die je kan gebruiken, zo had je invalid/ valid en user-invalid/user-valid. Naast dit kregen wij ook uitleg over wanneer een validatie kon plaatsvinden, dit kon met onblur, keypress en submit.
+
 ## HTML
 [Afbeelding van bouwstenen]
-- Uitleg van hoe ik mijn HTML heb opgebouwd.
 
-Toen ik begon met de opdracht heb ik al mijn bouwstenen uitgewerkt in HTML. Vervolgens heb ik zoveel mogelijk de het format van de originele pdf geprobeerd na te maken met HTML.
+Toen ik begon met de opdracht heb ik geprobeerd zoveel mogelijk bouwstenen die zich herhalen uit te werken in HTML. Vervolgens heb ik zoveel mogelijk de het format van de originele pdf geprobeerd na te maken met HTML zonder nog attributen aan het element te geven.
 
 ## Input types
-Voor de bouwstenen heb ik gekeken naar verschillende input types, de meeste bouwstenen hebben input type="text" maar zo heb ik ook een input type="date", input type="number", input type="tel" en input type="email".
+[Afbeelding van input type]
+Voor de bouwstenen heb ik gekeken naar verschillende input types, de meeste bouwstenen hebben input type="text" maar zo heb ik ook een input type="date", input type="number", input type="tel" en input type="email". 
+
+[Afbeelding van attributen}
+## attributen
 
 ## foutmeldingen
 [Afbeelding van regular expressions]
